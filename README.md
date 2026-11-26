@@ -18,6 +18,6 @@
 
 ### 📫 Conectemos
 
-* 🌐 **Portafolio:** *(Pegá acá tu URL de Netlify apenas la tengas)*
+* 🌐 **Portafolio:** [https://lautarorojo.netlify.app](https://lautarorojo.netlify.app)
 * 💼 **LinkedIn:** [linkedin.com/in/lautarorojo](https://www.linkedin.com/in/lautarorojo)
 * 📧 **Email:** rojolautaro.97@outlook.com

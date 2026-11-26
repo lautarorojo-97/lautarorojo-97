@@ -4,7 +4,7 @@
 * 🚀 Co-Founder & Strategic Partner en **.dEVS Software Solutions** — Desarrollo de software a medida, bases de datos y Business Intelligence
 * 💻 Enfocado en **Backend, POO, Clean Code y Arquitectura en Capas**
 
----
+----
 
 ### 🛠️ Stack Tecnológico
 
